@@ -1,0 +1,25 @@
+/* Ember Isle — the page around the canvas: dark, so the game reads. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #10141f;
+  color: #e8e4d8;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+}
+main { padding: 12px; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  background: #7fae56;
+  border-radius: 10px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.55);
+}
+.hint {
+  margin: 10px 4px 0;
+  font-size: 13px;
+  color: #9aa3b8;
+  text-align: center;
+}
